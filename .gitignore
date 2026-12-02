@@ -1,0 +1,7 @@
+# Ignorar carpetas temporales/diseño local
+figma/
+
+# Archivos de sistema / temporales
+.DS_Store
+Thumbs.db
+*.tmp
